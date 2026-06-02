@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8960C" />
+    </linearGradient>
+    <linearGradient id="topBarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003366" />
+      <stop offset="100%" stop-color="#001A33" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#0A1929" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="url(#topBarGradient)" />
+  <rect x="0" y="80" width="1280" height="2" fill="#D4AF37" />
+
+  
+  <text x="40" y="50" font-family="'Microsoft YaHei', Arial" font-size="28" font-weight="bold" fill="#FFFFFF">
+    六大套利策略全景
+  </text>
+
+  
+  <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M44,100 H1236 A4,4 0 0 1 1240,104 V146 A4,4 0 0 1 1236,150 H44 A4,4 0 0 1 40,146 V104 A4,4 0 0 1 44,100 Z" />
+  <text x="60" y="132" font-family="'Microsoft YaHei', Arial" font-size="18" fill="#D4AF37" font-weight="bold">
+    💡 核心洞察：不同套利策略针对不同的市场低效，各有其适用场景与风险特征
+  </text>
+
+  
+  
+  
+  <g transform="translate(40, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      空间套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：跨市场价差</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">低价买入 + 高价卖出</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：多交易所资产</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#2E7D32" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">低</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">挑战：交易成本、执行速度</text>
+  </g>
+
+  
+  <g transform="translate(450, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      统计套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：均值回归</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">历史关系 + 偏离交易</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：股票、期货</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#F57C00" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">中高</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">挑战：模型失效、流动性</text>
+  </g>
+
+  
+  <g transform="translate(860, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      三角套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：交叉汇率差异</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">三种货币循环交易</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：外汇、加密货币</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#C62828" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">高</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">挑战：95%机会&lt;5秒</text>
+  </g>
+
+  
+  
+  <g transform="translate(40, 390)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      并购套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：事件驱动</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">买入目标 + 做空收购方</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：M&amp;A交易</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#F57C00" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">中高</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">挑战：交易失败风险</text>
+  </g>
+
+  
+  <g transform="translate(450, 390)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      可转债套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：股债结合</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">做多转债 + 做空股票</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：可转债市场</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#F57C00" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">中高</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">挑战：信用事件、流动性</text>
+  </g>
+
+  
+  <g transform="translate(860, 390)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H374 A6,6 0 0 1 380,6 V194 A6,6 0 0 1 374,200 H6 A6,6 0 0 1 0,194 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.6" d="M6,0 H374 A6,6 0 0 1 380,6 V34 A6,6 0 0 1 374,40 H6 A6,6 0 0 1 0,34 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="27" font-family="'Microsoft YaHei', Arial" font-size="18" font-weight="bold" fill="#D4AF37">
+      固定收益套利
+    </text>
+    <text x="20" y="65" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">核心逻辑：利率策略</text>
+    <text x="20" y="90" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#78909C">价差交易、曲线套利</text>
+    <text x="20" y="115" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">适用市场：债券、MBS</text>
+    <text x="20" y="140" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5">风险等级：</text>
+    <path fill="#C62828" d="M87,125 H143 A2,2 0 0 1 145,127 V141 A2,2 0 0 1 143,143 H87 A2,2 0 0 1 85,141 V127 A2,2 0 0 1 87,125 Z" />
+    <text x="115" y="139" text-anchor="middle" font-size="11" fill="#FFFFFF">高</text>
+    <text x="20" y="170" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">"压路机前捡镍币"</text>
+  </g>
+
+  
+  <g transform="translate(0, 680)">
+    <text x="40" y="0" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      来源：QuantInsti | CQF | Investopedia
+    </text>
+    <text x="1200" y="0" text-anchor="end" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      03
+    </text>
+  </g>
+</svg>

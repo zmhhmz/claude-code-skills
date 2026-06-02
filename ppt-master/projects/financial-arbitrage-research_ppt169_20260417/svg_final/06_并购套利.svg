@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8960C" />
+    </linearGradient>
+    <linearGradient id="topBarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003366" />
+      <stop offset="100%" stop-color="#001A33" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#0A1929" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="url(#topBarGradient)" />
+  <rect x="0" y="80" width="1280" height="2" fill="#D4AF37" />
+
+  
+  <text x="40" y="50" font-family="'Microsoft YaHei', Arial" font-size="28" font-weight="bold" fill="#FFFFFF">
+    并购套利：事件驱动的博弈
+  </text>
+
+  
+  <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M44,100 H1236 A4,4 0 0 1 1240,104 V146 A4,4 0 0 1 1236,150 H44 A4,4 0 0 1 40,146 V104 A4,4 0 0 1 44,100 Z" />
+  <text x="60" y="132" font-family="'Microsoft YaHei', Arial" font-size="18" fill="#D4AF37" font-weight="bold">
+    📊 核心洞察：成功率预测是关键，风险收益高度不对称
+  </text>
+
+  
+  <g transform="translate(40, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H594 A6,6 0 0 1 600,6 V154 A6,6 0 0 1 594,160 H6 A6,6 0 0 1 0,154 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H594 A6,6 0 0 1 600,6 V24 A6,6 0 0 1 594,30 H6 A6,6 0 0 1 0,24 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="21" font-family="'Microsoft YaHei', Arial" font-size="14" font-weight="bold" fill="#D4AF37">
+      策略类型
+    </text>
+
+    
+    <g transform="translate(20, 45)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H266 A4,4 0 0 1 270,4 V96 A4,4 0 0 1 266,100 H4 A4,4 0 0 1 0,96 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="135" y="30" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">现金并购</text>
+      <g transform="translate(15, 45)">
+        <circle cx="5" cy="5" r="3" fill="#D4AF37" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">买入目标公司股票</text>
+      </g>
+      <g transform="translate(15, 65)">
+        <circle cx="5" cy="5" r="3" fill="#D4AF37" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">等待并购完成</text>
+      </g>
+      <g transform="translate(15, 85)">
+        <circle cx="5" cy="5" r="3" fill="#2E7D32" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">风险：交易失败</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(310, 45)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H266 A4,4 0 0 1 270,4 V96 A4,4 0 0 1 266,100 H4 A4,4 0 0 1 0,96 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="135" y="30" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">股票并购</text>
+      <g transform="translate(15, 45)">
+        <circle cx="5" cy="5" r="3" fill="#D4AF37" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">买入目标 + 做空收购方</text>
+      </g>
+      <g transform="translate(15, 65)">
+        <circle cx="5" cy="5" r="3" fill="#D4AF37" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">锁定汇差（设置价差）</text>
+      </g>
+      <g transform="translate(15, 85)">
+        <circle cx="5" cy="5" r="3" fill="#F57C00" />
+        <text x="15" y="9" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">风险：汇率波动</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g transform="translate(660, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H574 A6,6 0 0 1 580,6 V154 A6,6 0 0 1 574,160 H6 A6,6 0 0 1 0,154 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H574 A6,6 0 0 1 580,6 V24 A6,6 0 0 1 574,30 H6 A6,6 0 0 1 0,24 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="21" font-family="'Microsoft YaHei', Arial" font-size="14" font-weight="bold" fill="#D4AF37">
+      成功率预测
+    </text>
+
+    
+    <g transform="translate(20, 45)">
+      <path fill="#0A1929" stroke="#C62828" stroke-width="1" d="M4,0 H256 A4,4 0 0 1 260,4 V96 A4,4 0 0 1 256,100 H4 A4,4 0 0 1 0,96 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="130" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#C62828" font-weight="bold">敌意收购</text>
+      <text x="130" y="55" text-anchor="middle" font-size="28" fill="#C62828" font-weight="bold">38%</text>
+      <text x="130" y="80" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">成功率</text>
+    </g>
+
+    <g transform="translate(300, 45)">
+      <path fill="#0A1929" stroke="#2E7D32" stroke-width="1" d="M4,0 H256 A4,4 0 0 1 260,4 V96 A4,4 0 0 1 256,100 H4 A4,4 0 0 1 0,96 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="130" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#2E7D32" font-weight="bold">友好收购</text>
+      <text x="130" y="55" text-anchor="middle" font-size="28" fill="#2E7D32" font-weight="bold">82%</text>
+      <text x="130" y="80" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">成功率</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(40, 350)">
+    <path fill="#1A2942" stroke="#C62828" stroke-width="2" d="M6,0 H1194 A6,6 0 0 1 1200,6 V224 A6,6 0 0 1 1194,230 H6 A6,6 0 0 1 0,224 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#C62828" fill-opacity="0.3" d="M6,0 H1194 A6,6 0 0 1 1200,6 V24 A6,6 0 0 1 1194,30 H6 A6,6 0 0 1 0,24 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="21" font-family="'Microsoft YaHei', Arial" font-size="14" font-weight="bold" fill="#C62828">
+      ⚠️ 风险特征：高度不对称
+    </text>
+
+    
+    <g transform="translate(30, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H356 A4,4 0 0 1 360,4 V156 A4,4 0 0 1 356,160 H4 A4,4 0 0 1 0,156 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="180" y="30" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">收益情景</text>
+      <path fill="#2E7D32" fill-opacity="0.2" d="M33,50 H327 A3,3 0 0 1 330,53 V92 A3,3 0 0 1 327,95 H33 A3,3 0 0 1 30,92 V53 A3,3 0 0 1 33,50 Z" />
+      <text x="180" y="70" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#2E7D32">交易成功</text>
+      <text x="180" y="88" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">收益 +5% ~ +15%</text>
+
+      <path fill="#C62828" fill-opacity="0.2" d="M33,105 H327 A3,3 0 0 1 330,108 V147 A3,3 0 0 1 327,150 H33 A3,3 0 0 1 30,147 V108 A3,3 0 0 1 33,105 Z" />
+      <text x="180" y="125" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#C62828">交易失败</text>
+      <text x="180" y="143" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">损失 -30% ~ -50%+</text>
+    </g>
+
+    
+    <g transform="translate(410, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H356 A4,4 0 0 1 360,4 V156 A4,4 0 0 1 356,160 H4 A4,4 0 0 1 0,156 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="180" y="30" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">主要风险</text>
+
+      <g transform="translate(15, 50)">
+        <circle cx="8" cy="8" r="5" fill="#C62828" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF" font-weight="bold">交易失败</text>
+        <text x="20" y="28" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">监管否决、股东否决</text>
+      </g>
+
+      <g transform="translate(15, 85)">
+        <circle cx="8" cy="8" r="5" fill="#F57C00" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF" font-weight="bold">价格削减</text>
+        <text x="20" y="28" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">收购价格下调</text>
+      </g>
+
+      <g transform="translate(15, 120)">
+        <circle cx="8" cy="8" r="5" fill="#F57C00" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF" font-weight="bold">延期风险</text>
+        <text x="20" y="28" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">年化收益下降</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(790, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H376 A4,4 0 0 1 380,4 V156 A4,4 0 0 1 376,160 H4 A4,4 0 0 1 0,156 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="190" y="30" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">历史表现</text>
+
+      <text x="20" y="60" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#D4AF37" font-weight="bold">1981-1996研究 (Baker)</text>
+      <text x="20" y="80" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">年化超额收益：9.6%</text>
+      <text x="20" y="98" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">破产率：22.7%</text>
+
+      <text x="20" y="125" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#D4AF37" font-weight="bold">HFRI并购套利指数 (1990-2005)</text>
+      <text x="20" y="145" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">单月最大涨幅：+2.9%</text>
+      <text x="200" y="145" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#C62828">单月最大跌幅：-6.5%</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(0, 680)">
+    <text x="40" y="0" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      来源：Wikipedia Merger Arbitrage | Baker &amp;amp; Savasoglu (2002)
+    </text>
+    <text x="1200" y="0" text-anchor="end" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      06
+    </text>
+  </g>
+</svg>

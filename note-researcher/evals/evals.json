@@ -1,0 +1,23 @@
+{
+  "skill_name": "note-researcher",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我介绍一下 Cursor 编辑器并创建笔记，我想了解它的主要功能和优势",
+      "expected_output": "创建一个关于 Cursor 的结构化笔记，包含概述、核心概念（AI代码编辑器）、关键要点（主要功能、与VS Code区别）、实际应用、参考资源。笔记应保存在 03-AI知识 目录，并在 待看内容.md 中添加条目。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "研究一下 LangChain 这个框架，帮我做个笔记，想了解它是什么以及怎么用",
+      "expected_output": "创建 LangChain 介绍笔记，包含框架概述、核心概念（Chains、Agents、Memory等）、关键要点（3-7个主要知识点）、实际应用示例、参考资源链接。笔记保存在 03-AI知识 目录，更新 待看内容.md。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我了解什么是 RAG（检索增强生成），并创建一篇笔记保存到 Obsidian",
+      "expected_output": "创建 RAG 主题笔记，解释什么是RAG、核心概念（检索+生成）、关键要点（工作原理、应用场景、优缺点）、实际应用、参考资料。笔记分类到 03-AI知识，添加到待看列表。",
+      "files": []
+    }
+  ]
+}

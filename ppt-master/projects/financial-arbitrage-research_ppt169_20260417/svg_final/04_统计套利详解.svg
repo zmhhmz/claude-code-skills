@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8960C" />
+    </linearGradient>
+    <linearGradient id="topBarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003366" />
+      <stop offset="100%" stop-color="#001A33" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#0A1929" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="url(#topBarGradient)" />
+  <rect x="0" y="80" width="1280" height="2" fill="#D4AF37" />
+
+  
+  <text x="40" y="50" font-family="'Microsoft YaHei', Arial" font-size="28" font-weight="bold" fill="#FFFFFF">
+    统计套利：量化交易的核心策略
+  </text>
+
+  
+  <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M44,100 H1236 A4,4 0 0 1 1240,104 V146 A4,4 0 0 1 1236,150 H44 A4,4 0 0 1 40,146 V104 A4,4 0 0 1 44,100 Z" />
+  <text x="60" y="132" font-family="'Microsoft YaHei', Arial" font-size="18" fill="#D4AF37" font-weight="bold">
+    ⚠️ 核心洞察：均值回归是核心，但模型失效风险需警惕
+  </text>
+
+  
+  <g transform="translate(40, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H1194 A6,6 0 0 1 1200,6 V124 A6,6 0 0 1 1194,130 H6 A6,6 0 0 1 0,124 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H1194 A6,6 0 0 1 1200,6 V29 A6,6 0 0 1 1194,35 H6 A6,6 0 0 1 0,29 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="24" font-family="'Microsoft YaHei', Arial" font-size="16" font-weight="bold" fill="#D4AF37">
+      核心特征
+    </text>
+
+    
+    <g transform="translate(20, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H276 A4,4 0 0 1 280,4 V61 A4,4 0 0 1 276,65 H4 A4,4 0 0 1 0,61 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="140" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">Beta中性</text>
+      <text x="140" y="48" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">消除市场风险暴露</text>
+    </g>
+
+    <g transform="translate(320, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H276 A4,4 0 0 1 280,4 V61 A4,4 0 0 1 276,65 H4 A4,4 0 0 1 0,61 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="140" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">短期持有</text>
+      <text x="140" y="48" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">秒级到天级</text>
+    </g>
+
+    <g transform="translate(620, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H276 A4,4 0 0 1 280,4 V61 A4,4 0 0 1 276,65 H4 A4,4 0 0 1 0,61 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="140" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">高换手率</text>
+      <text x="140" y="48" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">频繁交易获利</text>
+    </g>
+
+    <g transform="translate(920, 50)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H276 A4,4 0 0 1 280,4 V61 A4,4 0 0 1 276,65 H4 A4,4 0 0 1 0,61 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="140" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="15" fill="#D4AF37" font-weight="bold">自动化执行</text>
+      <text x="140" y="48" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">算法驱动交易</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(40, 320)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H734 A6,6 0 0 1 740,6 V254 A6,6 0 0 1 734,260 H6 A6,6 0 0 1 0,254 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H734 A6,6 0 0 1 740,6 V29 A6,6 0 0 1 734,35 H6 A6,6 0 0 1 0,29 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="24" font-family="'Microsoft YaHei', Arial" font-size="16" font-weight="bold" fill="#D4AF37">
+      实施流程
+    </text>
+
+    
+    
+    <g transform="translate(30, 60)">
+      <path fill="#0A1929" stroke="#D4AF37" stroke-width="2" d="M4,0 H196 A4,4 0 0 1 200,4 V76 A4,4 0 0 1 196,80 H4 A4,4 0 0 1 0,76 V4 A4,4 0 0 1 4,0 Z" />
+      <circle cx="30" cy="20" r="12" fill="#D4AF37" />
+      <text x="30" y="25" text-anchor="middle" font-size="14" fill="#0A1929" font-weight="bold">1</text>
+      <text x="115" y="35" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">评分阶段</text>
+      <text x="115" y="58" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">给每个股票打分</text>
+      <text x="115" y="73" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#78909C">基于均值回归信号</text>
+    </g>
+
+    
+    <polygon points="250,100 270,90 270,95 285,95 285,105 270,105 270,110" fill="#D4AF37" fill-opacity="0.6" />
+
+    
+    <g transform="translate(300, 60)">
+      <path fill="#0A1929" stroke="#D4AF37" stroke-width="2" d="M4,0 H196 A4,4 0 0 1 200,4 V76 A4,4 0 0 1 196,80 H4 A4,4 0 0 1 0,76 V4 A4,4 0 0 1 4,0 Z" />
+      <circle cx="30" cy="20" r="12" fill="#D4AF37" />
+      <text x="30" y="25" text-anchor="middle" font-size="14" fill="#0A1929" font-weight="bold">2</text>
+      <text x="115" y="35" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">风险削减</text>
+      <text x="115" y="58" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">构建Beta中性组合</text>
+      <text x="115" y="73" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#78909C">匹配行业/地区</text>
+    </g>
+
+    
+    <polygon points="520,100 540,90 540,95 555,95 555,105 540,105 540,110" fill="#D4AF37" fill-opacity="0.6" />
+
+    
+    <g transform="translate(570, 60)">
+      <path fill="#0A1929" stroke="#D4AF37" stroke-width="2" d="M4,0 H136 A4,4 0 0 1 140,4 V76 A4,4 0 0 1 136,80 H4 A4,4 0 0 1 0,76 V4 A4,4 0 0 1 4,0 Z" />
+      <circle cx="30" cy="20" r="12" fill="#D4AF37" />
+      <text x="30" y="25" text-anchor="middle" font-size="14" fill="#0A1929" font-weight="bold">3</text>
+      <text x="85" y="35" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">动态平衡</text>
+      <text x="85" y="58" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">维持Delta中性</text>
+      <text x="85" y="73" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#78909C">实时再平衡</text>
+    </g>
+
+    
+    <g transform="translate(30, 160)">
+      <path fill="#001A33" stroke="#37474F" stroke-width="1" d="M4,0 H676 A4,4 0 0 1 680,4 V81 A4,4 0 0 1 676,85 H4 A4,4 0 0 1 0,81 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="20" y="25" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">关键指标：</text>
+
+      <g transform="translate(20, 35)">
+        <text x="0" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">• 持仓数量：</text>
+        <text x="80" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">数百至数千只股票</text>
+      </g>
+      <g transform="translate(300, 35)">
+        <text x="0" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">• 换手率：</text>
+        <text x="55" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">极高（日级交易）</text>
+      </g>
+      <g transform="translate(20, 55)">
+        <text x="0" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">• 风险模型：</text>
+        <text x="80" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">Barra/APT/Northfield</text>
+      </g>
+      <g transform="translate(300, 55)">
+        <text x="0" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#B0BEC5">• 利润来源：</text>
+        <text x="80" y="15" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">均值回归 + 动态对冲</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g transform="translate(800, 320)">
+    <path fill="#1A2942" stroke="#C62828" stroke-width="2" d="M6,0 H434 A6,6 0 0 1 440,6 V254 A6,6 0 0 1 434,260 H6 A6,6 0 0 1 0,254 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#C62828" fill-opacity="0.3" d="M6,0 H434 A6,6 0 0 1 440,6 V29 A6,6 0 0 1 434,35 H6 A6,6 0 0 1 0,29 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="24" font-family="'Microsoft YaHei', Arial" font-size="16" font-weight="bold" fill="#C62828">
+      ⚠️ 关键风险：2007量化危机
+    </text>
+
+    <text x="30" y="70" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#FFFFFF" font-weight="bold">
+      危机过程
+    </text>
+    <g transform="translate(30, 85)">
+      <path fill="#0A1929" d="M3,0 H377 A3,3 0 0 1 380,3 V27 A3,3 0 0 1 377,30 H3 A3,3 0 0 1 0,27 V3 A3,3 0 0 1 3,0 Z" />
+      <text x="15" y="20" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">某基金面临赎回/保证金要求</text>
+    </g>
+    <g transform="translate(30, 120)">
+      <path fill="#0A1929" d="M3,0 H377 A3,3 0 0 1 380,3 V27 A3,3 0 0 1 377,30 H3 A3,3 0 0 1 0,27 V3 A3,3 0 0 1 3,0 Z" />
+      <text x="15" y="20" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">强制快速平仓 → 价格压力</text>
+    </g>
+    <g transform="translate(30, 155)">
+      <path fill="#0A1929" d="M3,0 H377 A3,3 0 0 1 380,3 V27 A3,3 0 0 1 377,30 H3 A3,3 0 0 1 0,27 V3 A3,3 0 0 1 3,0 Z" />
+      <text x="15" y="20" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#B0BEC5">其他基金持有相似仓位 → 连锁反应</text>
+    </g>
+
+    <text x="30" y="210" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#C62828" font-weight="bold">
+      教训
+    </text>
+    <text x="30" y="235" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">
+      • 模型同质化导致踩踏风险
+    </text>
+    <text x="230" y="235" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">
+      • 流动性风险被低估
+    </text>
+  </g>
+
+  
+  <g transform="translate(0, 680)">
+    <text x="40" y="0" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      来源：Wikipedia Statistical Arbitrage | QuantInsti
+    </text>
+    <text x="1200" y="0" text-anchor="end" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      04
+    </text>
+  </g>
+</svg>

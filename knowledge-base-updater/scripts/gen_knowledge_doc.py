@@ -1,0 +1,1 @@
+/Users/zhouminghao/.claude/skills/knowledge-base-generator/scripts/gen_knowledge_doc.py

@@ -1,0 +1,112 @@
+{
+  "skill_name": "note-researcher",
+  "iteration": 1,
+  "evals": [
+    {
+      "eval_id": 0,
+      "eval_name": "cursor-intro",
+      "prompt": "帮我介绍一下 Cursor 编辑器并创建笔记，我想了解它的主要功能和优势",
+      "configurations": [
+        {
+          "name": "with_skill",
+          "pass_rate": 0.86,
+          "passed": 6,
+          "failed": 1,
+          "total": 7,
+          "duration_seconds": 371.14,
+          "tokens": 30645
+        },
+        {
+          "name": "without_skill",
+          "pass_rate": 0.83,
+          "passed": 5,
+          "failed": 1,
+          "total": 6,
+          "duration_seconds": 42.67,
+          "tokens": 36625
+        }
+      ]
+    },
+    {
+      "eval_id": 1,
+      "eval_name": "langchain-research",
+      "prompt": "研究一下 LangChain 这个框架，帮我做个笔记，想了解它是什么以及怎么用",
+      "configurations": [
+        {
+          "name": "with_skill",
+          "pass_rate": 0.89,
+          "passed": 8,
+          "failed": 1,
+          "total": 9,
+          "duration_seconds": 422.62,
+          "tokens": 38487
+        },
+        {
+          "name": "without_skill",
+          "pass_rate": 0.86,
+          "passed": 6,
+          "failed": 1,
+          "total": 7,
+          "duration_seconds": 419.36,
+          "tokens": 31618
+        }
+      ]
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "rag-introduction",
+      "prompt": "帮我了解什么是 RAG（检索增强生成），并创建一篇笔记保存到 Obsidian",
+      "configurations": [
+        {
+          "name": "with_skill",
+          "pass_rate": 0.89,
+          "passed": 8,
+          "failed": 1,
+          "total": 9,
+          "duration_seconds": 50.86,
+          "tokens": 35109
+        },
+        {
+          "name": "without_skill",
+          "pass_rate": 0.86,
+          "passed": 6,
+          "failed": 1,
+          "total": 7,
+          "duration_seconds": 37.45,
+          "tokens": 33757
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "with_skill": {
+      "avg_pass_rate": 0.88,
+      "pass_rate_stddev": 0.02,
+      "avg_duration": 281.54,
+      "duration_stddev": 188.08,
+      "avg_tokens": 34747,
+      "tokens_stddev": 3961
+    },
+    "without_skill": {
+      "avg_pass_rate": 0.85,
+      "pass_rate_stddev": 0.02,
+      "avg_duration": 166.49,
+      "duration_stddev": 196.32,
+      "avg_tokens": 34000,
+      "tokens_stddev": 2414
+    }
+  },
+  "delta": {
+    "pass_rate": "+0.03",
+    "duration": "+115.05s (slower)",
+    "tokens": "+747"
+  },
+  "analyst_notes": [
+    "The with_skill configuration consistently achieves higher pass rates (0.86-0.89 vs 0.83-0.86)",
+    "Key improvement: Better categorization - with_skill correctly places LangChain and RAG in 03-AI知识 folder, while without_skill puts notes in Vault root",
+    "Both configurations fail to update 待看内容.md - this is a critical missing feature that needs to be addressed",
+    "with_skill takes longer on average but produces better organized output with proper categorization",
+    "Content quality is good in both configurations, suggesting the baseline model already has strong research and writing capabilities",
+    "The skill's value proposition is primarily in (1) consistent categorization and (2) structured workflow for research"
+  ]
+}

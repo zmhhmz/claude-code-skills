@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8960C" />
+    </linearGradient>
+    <linearGradient id="topBarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003366" />
+      <stop offset="100%" stop-color="#001A33" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#0A1929" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="url(#topBarGradient)" />
+  <rect x="0" y="80" width="1280" height="2" fill="#D4AF37" />
+
+  
+  <text x="40" y="50" font-family="'Microsoft YaHei', Arial" font-size="28" font-weight="bold" fill="#FFFFFF">
+    固定收益领域的套利智慧
+  </text>
+
+  
+  <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M44,100 H1236 A4,4 0 0 1 1240,104 V146 A4,4 0 0 1 1236,150 H44 A4,4 0 0 1 40,146 V104 A4,4 0 0 1 44,100 Z" />
+  <text x="60" y="132" font-family="'Microsoft YaHei', Arial" font-size="18" fill="#D4AF37" font-weight="bold">
+    💰 核心洞察："压路机前捡镍币" - 小收益、大风险
+  </text>
+
+  
+  <g transform="translate(40, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H574 A6,6 0 0 1 580,6 V354 A6,6 0 0 1 574,360 H6 A6,6 0 0 1 0,354 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H574 A6,6 0 0 1 580,6 V29 A6,6 0 0 1 574,35 H6 A6,6 0 0 1 0,29 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="24" font-family="'Microsoft YaHei', Arial" font-size="16" font-weight="bold" fill="#D4AF37">
+      可转债套利
+    </text>
+
+    
+    <g transform="translate(30, 60)">
+      <path fill="#0A1929" stroke="#D4AF37" stroke-width="1" d="M4,0 H516 A4,4 0 0 1 520,4 V76 A4,4 0 0 1 516,80 H4 A4,4 0 0 1 0,76 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="260" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="14" fill="#D4AF37" font-weight="bold">仓位结构</text>
+      <g transform="translate(30, 40)">
+        <path fill="#2E7D32" fill-opacity="0.3" d="M3,0 H217 A3,3 0 0 1 220,3 V27 A3,3 0 0 1 217,30 H3 A3,3 0 0 1 0,27 V3 A3,3 0 0 1 3,0 Z" />
+        <text x="110" y="20" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">做多可转债</text>
+      </g>
+      <text x="260" y="60" text-anchor="middle" font-size="20" fill="#D4AF37">+</text>
+      <g transform="translate(270, 40)">
+        <path fill="#C62828" fill-opacity="0.3" d="M3,0 H217 A3,3 0 0 1 220,3 V27 A3,3 0 0 1 217,30 H3 A3,3 0 0 1 0,27 V3 A3,3 0 0 1 3,0 Z" />
+        <text x="110" y="20" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">做空正股</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(30, 155)">
+      <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H516 A4,4 0 0 1 520,4 V96 A4,4 0 0 1 516,100 H4 A4,4 0 0 1 0,96 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="20" y="25" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#B0BEC5" font-weight="bold">收益来源</text>
+
+      <g transform="translate(20, 40)">
+        <circle cx="8" cy="8" r="5" fill="#D4AF37" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">债券利息收入</text>
+      </g>
+      <g transform="translate(20, 60)">
+        <circle cx="8" cy="8" r="5" fill="#D4AF37" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">动态对冲收益（Delta再平衡）</text>
+      </g>
+      <g transform="translate(20, 80)">
+        <circle cx="8" cy="8" r="5" fill="#D4AF37" />
+        <text x="20" y="12" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#FFFFFF">波动率套利</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(30, 270)">
+      <path fill="#C62828" fill-opacity="0.1" stroke="#C62828" stroke-width="1" d="M4,0 H516 A4,4 0 0 1 520,4 V76 A4,4 0 0 1 516,80 H4 A4,4 0 0 1 0,76 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="20" y="25" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#C62828" font-weight="bold">经典案例</text>
+
+      <text x="20" y="50" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">• GM 2005：信用降级 + Kerkorian要约</text>
+      <text x="20" y="68" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">• 1987股灾：转债跌幅超过股票（流动性危机）</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(640, 170)">
+    <path fill="#1A2942" stroke="#37474F" stroke-width="1" d="M6,0 H594 A6,6 0 0 1 600,6 V354 A6,6 0 0 1 594,360 H6 A6,6 0 0 1 0,354 V6 A6,6 0 0 1 6,0 Z" />
+    <path fill="#003366" fill-opacity="0.5" d="M6,0 H594 A6,6 0 0 1 600,6 V29 A6,6 0 0 1 594,35 H6 A6,6 0 0 1 0,29 V6 A6,6 0 0 1 6,0 Z" />
+    <text x="20" y="24" font-family="'Microsoft YaHei', Arial" font-size="16" font-weight="bold" fill="#D4AF37">
+      固定收益套利策略
+    </text>
+
+    
+    <g transform="translate(20, 55)">
+      
+      <g transform="translate(0, 0)">
+        <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">掉期价差</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">国债收益率</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">vs 掉期利率</text>
+      </g>
+
+      <g transform="translate(195, 0)">
+        <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">曲线套利</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">收益率曲线</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">凸度/平坦度</text>
+      </g>
+
+      <g transform="translate(390, 0)">
+        <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">抵押套利</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">MBS产品</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">提前还款风险</text>
+      </g>
+
+      
+      <g transform="translate(0, 85)">
+        <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">波动率套利</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">隐含波动率</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">vs 预测波动率</text>
+      </g>
+
+      <g transform="translate(195, 85)">
+        <path fill="#0A1929" stroke="#37474F" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">资本结构</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">债券vs股票</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#B0BEC5">CDS价差交易</text>
+      </g>
+
+      
+      <g transform="translate(390, 85)">
+        <path fill="#C62828" fill-opacity="0.15" stroke="#C62828" stroke-width="1" d="M4,0 H176 A4,4 0 0 1 180,4 V66 A4,4 0 0 1 176,70 H4 A4,4 0 0 1 0,66 V4 A4,4 0 0 1 4,0 Z" />
+        <text x="90" y="25" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="12" fill="#C62828" font-weight="bold">风险特征</text>
+        <text x="90" y="45" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#FFFFFF">高杠杆要求</text>
+        <text x="90" y="60" text-anchor="middle" font-family="'Microsoft YaHei', Arial" font-size="10" fill="#FFFFFF">模型风险极高</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(20, 240)">
+      <path fill="#001A33" stroke="#37474F" stroke-width="1" d="M4,0 H556 A4,4 0 0 1 560,4 V106 A4,4 0 0 1 556,110 H4 A4,4 0 0 1 0,106 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="20" y="30" font-family="'Microsoft YaHei', Arial" font-size="13" fill="#D4AF37" font-weight="bold">"压路机前捡镍币"的含义</text>
+
+      <g transform="translate(20, 50)">
+        <circle cx="5" cy="5" r="4" fill="#F57C00" />
+        <text x="15" y="10" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">收益微小但持续</text>
+      </g>
+      <g transform="translate(20, 70)">
+        <circle cx="5" cy="5" r="4" fill="#F57C00" />
+        <text x="15" y="10" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">一次失误可能导致重大损失</text>
+      </g>
+      <g transform="translate(20, 90)">
+        <circle cx="5" cy="5" r="4" fill="#C62828" />
+        <text x="15" y="10" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#FFFFFF">需要严格风险控制和充足资本</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g transform="translate(0, 680)">
+    <text x="40" y="0" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      来源：Wikipedia Convertible/Fixed Income Arbitrage
+    </text>
+    <text x="1200" y="0" text-anchor="end" font-family="'Microsoft YaHei', Arial" font-size="11" fill="#78909C">
+      07
+    </text>
+  </g>
+</svg>

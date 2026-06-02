@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "rag-introduction",
+  "prompt": "帮我了解什么是 RAG（检索增强生成），并创建一篇笔记保存到 Obsidian",
+  "assertions": []
+}

@@ -1,0 +1,6 @@
+{
+  "eval_id": 1,
+  "eval_name": "langchain-research",
+  "prompt": "研究一下 LangChain 这个框架，帮我做个笔记，想了解它是什么以及怎么用",
+  "assertions": []
+}
